@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>US Shutters and Blinds | Premium Custom Window Treatments in Southern California</title>
+    <meta name="description" content="Expert installation of custom blinds, shades, and shutters in Pomona, Irvine, Anaheim & all Southern California. Free in-home consultation. Clear pricing, perfect fit.">
+    <style>
+        /* Color Scheme Derived from Logo */
+        :root {
+            --primary-dark: #2c3e50;  /* Dark Blue/Gray for headers, footer */
+            --primary-light: #3498db; /* Light Blue for accents, links */
+            --accent: #e67e22;        /* Warm Orange/Amber for CTAs */
+            --neutral-light: #ecf0f1; /* Light Gray for backgrounds */
+            --neutral-dark: #7f8c8d;  /* Dark Gray for secondary text */
+            --white: #ffffff;
+        }
+
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: var(--white);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--accent);
+            color: var(--white);
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: #d35400;
+            transform: translateY(-2px);
+        }
+
+        section {
+            padding: 60px 0;
+        }
+
+        h1, h2, h3 {
+            margin-bottom: 1rem;
+            color: var(--primary-dark);
+            line-height: 1.2;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent);
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            gap: 20px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            height: 50px;
+            width: auto;
+            max-width: 200px;
+        }
+
+        .phone {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            white-space: nowrap;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.9)), url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1750&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            text-align: center;
+            padding: 80px 0;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto 2.5rem;
+        }
+
+        /* Service Areas Section */
+        .service-areas {
+            background-color: var(--neutral-light);
+        }
+
+        .service-areas-intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            font-size: 1rem;
+            color: var(--neutral-dark);
+            line-height: 1.6;
+        }
+
+        .cities-grid-3x3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .city {
+            background-color: var(--white);
+            padding: 15px 10px;
+            border-radius: 6px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            color: var(--primary-dark);
+            font-weight: 600;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 70px;
+            font-size: 0.9rem;
+        }
+
+        .city:hover {
+            transform: translateY(-3px);
+            background-color: var(--primary-light);
+            color: var(--white);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 2rem;
+        }
+
+        .service-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-content {
+            padding: 20px;
+        }
+
+        .service-content h3 {
+            color: var(--primary-dark);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .service-list {
+            list-style-type: none;
+        }
+
+        .service-list li {
+            padding: 6px 0;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 20px;
+            font-size: 0.9rem;
+        }
+
+        .service-list li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        /* Blog Section */
+        .blog {
+            background-color: var(--neutral-light);
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .blog-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .blog-content {
+            padding: 20px;
+        }
+
+        .blog-content h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--primary-dark);
+        }
+
+        .blog-content a {
+            color: var(--primary-light);
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+
+        .blog-content a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contact Section */
+        .contact {
+            text-align: center;
+        }
+
+        .contact-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .contact-content h2 {
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-content p {
+            font-size: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        /* Citations Section */
+        .citations {
+            overflow: hidden;
+        }
+
+        .citations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 12px;
+        }
+
+        .citation-link {
+            display: block;
+            padding: 12px 8px;
+            background-color: var(--white);
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            text-align: center;
+            transition: all 0.3s ease;
+            color: var(--primary-dark);
+            font-weight: 500;
+            font-size: 0.85rem;
+            word-break: break-word;
+        }
+
+        .citation-link:hover {
+            background-color: var(--primary-light);
+            color: var(--white);
+            border-color: var(--primary-light);
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 40px 0 20px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-logo {
+            height: 40px;
+            width: auto;
+            margin-bottom: 15px;
+            max-width: 180px;
+        }
+
+        .footer-info h3,
+        .footer-links h3 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: var(--white);
+        }
+
+        .footer-links ul {
+            list-style-type: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 8px;
+        }
+
+        .footer-links a {
+            color: #ddd;
+            transition: color 0.3s ease;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        .footer-info p {
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .footer-contact p {
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #bbb;
+            font-size: 0.8rem;
+        }
+
+        /* ===== MOBILE RESPONSIVE STYLES ===== */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+                padding: 0 10px;
+            }
+
+            section {
+                padding: 40px 0;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+                margin-bottom: 1.5rem;
+            }
+
+            /* Header Mobile */
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+                padding: 10px 0;
+            }
+
+            .logo {
+                height: 45px;
+            }
+
+            .phone {
+                font-size: 1rem;
+            }
+
+            /* Hero Mobile */
+            .hero {
+                padding: 60px 0;
+            }
+
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+                margin-bottom: 2rem;
+            }
+
+            .btn {
+                padding: 10px 25px;
+                font-size: 1rem;
+            }
+
+            /* Service Areas Mobile */
+            .cities-grid-3x3 {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+
+            .city {
+                padding: 12px 8px;
+                min-height: 60px;
+                font-size: 0.85rem;
+            }
+
+            .service-areas-intro {
+                font-size: 0.95rem;
+                margin-bottom: 1.5rem;
+            }
+
+            /* Services Mobile */
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .service-content {
+                padding: 15px;
+            }
+
+            .service-content h3 {
+                font-size: 1.2rem;
+            }
+
+            /* Blog Mobile */
+            .blog-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .blog-content {
+                padding: 15px;
+            }
+
+            .blog-content h3 {
+                font-size: 1.1rem;
+            }
+
+            /* Citations Mobile */
+            .citations-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8px;
+            }
+
+            .citation-link {
+                padding: 10px 5px;
+                font-size: 0.8rem;
+            }
+
+            /* Footer Mobile */
+            .footer-container {
+                grid-template-columns: 1fr;
+                gap: 25px;
+                text-align: center;
+            }
+
+            .footer-logo {
+                height: 35px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            h2 {
+                font-size: 1.3rem;
+            }
+
+            /* Service Areas Extra Small */
+            .cities-grid-3x3 {
+                grid-template-columns: 1fr;
+                gap: 8px;
+            }
+
+            .city {
+                padding: 10px 8px;
+                min-height: 55px;
+                font-size: 0.8rem;
+            }
+
+            /* Citations Extra Small */
+            .citations-grid {
+                grid-template-columns: 1fr;
+                gap: 6px;
+            }
+
+            .citation-link {
+                padding: 8px 5px;
+                font-size: 0.75rem;
+            }
+
+            /* Hero Extra Small */
+            .hero {
+                padding: 50px 0;
+            }
+
+            .hero h1 {
+                font-size: 1.4rem;
+            }
+
+            .hero p {
+                font-size: 0.9rem;
+            }
+        }
+
+        /* Prevent horizontal scrolling on very small screens */
+        @media (max-width: 320px) {
+            .container {
+                width: 98%;
+                padding: 0 5px;
+            }
+            
+            .city, .citation-link {
+                font-size: 0.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo-container">
+                <a href="https://usshuttersandblinds.com/">
+                    <img src="https://usshuttersandblinds.com/wp-content/uploads/2025/03/shutter-blind-logo-1-2048x352.png" alt="US Shutters and Blinds Logo" class="logo">
+                </a>
+            </div>
+            <div class="phone">
+                <a href="tel:9096438749">(909) 643-8749</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Custom Window Treatments in Pomona & Southern California</h1>
+            <p>Transform your Southern California home with premium custom window treatments from US Shutters and Blinds. As Pomona's trusted window covering specialists, we provide expert installation of high-quality blinds, shades, and shutters tailored to your unique style and functional needs.</p>
+            <a href="#contact" class="btn">Get a Free Design Consultation</a>
+        </div>
+    </section>
+
+    <!-- Service Areas Section -->
+    <section class="service-areas">
+        <div class="container">
+            <h2>Our Service Areas</h2>
+            <p class="service-areas-intro">For over a decade, we've proudly served Southern California homeowners with premium custom window treatments. Our expert installation teams bring quality blinds, shades, and shutters to communities across Orange County, Los Angeles County, and the Inland Empire.</p>
+            
+            <div class="cities-grid-3x3">
+                <a href="https://usshuttersandblinds.com/locations/anaheim-ca/" class="city">Anaheim, CA</a>
+                <a href="https://usshuttersandblinds.com/locations/huntington-beach-ca/" class="city">Huntington Beach, CA</a>
+                <a href="https://usshuttersandblinds.com/locations/pomona-ca/" class="city">Pomona, CA</a>
+                <a href="https://usshuttersandblinds.com/locations/orange-ca/" class="city">Orange, CA</a>
+                <a href="https://usshuttersandblinds.com/locations/costa-mesa-ca/" class="city">Costa Mesa, CA</a>
+                <a href="https://usshuttersandblinds.com/locations/newport-beach-ca/" class="city">Newport Beach, CA</a>
+                <a href="https://usshuttersandblinds.com/locations/la-habra-ca/" class="city">La Habra, CA</a>
+                <a href="https://usshuttersandblinds.com/locations/brea-ca/" class="city">Brea, CA</a>
+                <a href="https://usshuttersandblinds.com/" class="city">Irvine, CA</a>
+            </div>
+        </div>
+    </section>
+
+<style>
+/* Service Areas Section */
+.service-areas {
+    background-color: var(--neutral-light);
+    padding: 80px 0;
+}
+
+.service-areas-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    font-size: 1.1rem;
+    color: var(--neutral-dark);
+    line-height: 1.6;
+}
+
+.cities-grid-3x3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.city {
+    background-color: var(--white);
+    padding: 20px 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    color: var(--primary-dark);
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80px;
+}
+
+.city:hover {
+    transform: translateY(-5px);
+    background-color: var(--primary-light);
+    color: var(--white);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .cities-grid-3x3 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+    
+    .service-areas {
+        padding: 60px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .cities-grid-3x3 {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .city {
+        padding: 18px 15px;
+        min-height: 70px;
+    }
+}
+</style>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2>Premium Window Coverings for Every Style and Need</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-content">
+                        <h3>Blinds</h3>
+                        <p>Control light and privacy with precision using our wide selection of custom-fitted blinds. We offer solutions for every window shape and size.</p>
+                        <ul class="service-list">
+                            <li>Wood Blinds</li>
+                            <li>Faux Wood Blinds</li>
+                            <li>Aluminum Blinds</li>
+                            <li>Vertical Blinds</li>
+                            <li>Motorized Blinds</li>
+                            <li>Patio Door Blinds</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-content">
+                        <h3>Shades</h3>
+                        <p>Add elegance and functionality to your space with our diverse range of shades, from light-filtering to blackout options.</p>
+                        <ul class="service-list">
+                            <li>Roller Shades</li>
+                            <li>Roman Shades</li>
+                            <li>Cellular Shades</li>
+                            <li>Solar Shades</li>
+                            <li>Motorized Shades</li>
+                            <li>Zebra Shades</li>
+                            <li>Outdoor Shades</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-content">
+                        <h3>Shutters</h3>
+                        <p>Enhance your home's aesthetic and value with our custom-crafted shutters, designed for durability and timeless appeal.</p>
+                        <ul class="service-list">
+                            <li>Plantation Shutters</li>
+                            <li>Wood Shutters</li>
+                            <li>Vinyl Shutters</li>
+                            <li>Interior Shutters</li>
+                            <li>Cafe Shutters</li>
+                            <li>Custom Shapes & Sizes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog">
+        <div class="container">
+            <h2>Expert Advice on Blinds, Shades & Shutters</h2>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-content">
+                        <h3>Modern Farmhouse Window Treatment Ideas</h3>
+                        <p>Discover how to blend rustic charm with contemporary style using the perfect window coverings for your farmhouse aesthetic.</p>
+                        <a href="https://usshuttersandblinds.com/Blogs/modern-farmhouse-window-treatments-ideas/">Read More</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-content">
+                        <h3>Are Plantation Shutters Still in Style?</h3>
+                        <p>Explore the timeless appeal of plantation shutters and why they remain a popular choice for today's homeowners.</p>
+                        <a href="https://usshuttersandblinds.com/Blogs/are-plantation-shutters-out-of-style/">Read More</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-content">
+                        <h3>How to Adjust Your Blinds for Maximum Privacy</h3>
+                        <p>Learn the simple techniques to position your blinds for optimal privacy while maintaining your desired light levels.</p>
+                        <a href="https://usshuttersandblinds.com/Blogs/which-way-to-turn-blinds-for-privacy/">Read More</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-content">
+                        <h3>Privacy Blinds That Beautifully Filter Light</h3>
+                        <p>Find the perfect balance between privacy and natural light with these innovative window treatment solutions.</p>
+                        <a href="https://usshuttersandblinds.com/Blogs/privacy-blinds-that-let-light-in/">Read More</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-content">
+                        <h3>Kitchen Window Treatment Ideas for Style & Function</h3>
+                        <p>Explore practical and stylish window covering options that stand up to kitchen conditions while enhancing your decor.</p>
+                        <a href="https://usshuttersandblinds.com/Blogs/window-treatment-ideas-for-the-kitchen/">Read More</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-content">
+                        <h3>Covering Large Windows: Blind Ideas & Solutions</h3>
+                        <p>Get expert tips on selecting and installing window treatments for oversized or unusually shaped windows.</p>
+                        <a href="https://usshuttersandblinds.com/Blogs/large-window-blinds-ideas/">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2>Let's design windows that reflect your style and quality you can always trust.</h2>
+                <p>Forget the stress of unreliable work and confusing quotes. With years of local expertise, US Shutters & Blinds delivers clear pricing, a perfect fit, and dependable service across Irvine and surrounding Southern California communities. Schedule your free in-home design consultation today and experience the difference in custom window blinds, shades, and shutters crafted with care.</p>
+                <a href="tel:9096438749" class="btn">Start Your Stress-Free Upgrade Today</a>
+            </div>
+        </div>
+    </section>
+<!-- Citations Section -->
+<section class="citations">
+    <div class="container">
+        <h2>Find Our Verified Business Profiles Online</h2>
+        <p style="text-align: center; margin-bottom: 3rem;">US Shutters and Blinds is a verified business on leading platforms. Explore our profiles for reviews, photos, and more information.</p>
+        <div class="citations-grid">
+            <a href="https://share.google/mqXO18DliJkUOcVhV" class="citation-link" target="_blank">Google Business Profile</a>
+            <a href="https://us.enrollbusiness.com/BusinessProfile/7215965/US%20Shutters%20and%20Blinds" class="citation-link" target="_blank">Enroll Business</a>
+            <a href="https://www.find-us-here.com/businesses/US-Shutters-and-Blinds-Pomona-California-USA/34270612/" class="citation-link" target="_blank">Find Us Here</a>
+            <a href="https://www.tupalo.co/pomona-california/us-shutters-and-blinds" class="citation-link" target="_blank">Tupalo</a>
+            <a href="https://www.callupcontact.com/b/businessprofile/US_Shutters_and_Blinds/9637459" class="citation-link" target="_blank">CallUpContact</a>
+            <a href="http://www.askmap.net/location/7356774/usa/us-shutters-and-blinds" class="citation-link" target="_blank">AskMap</a>
+            <a href="https://www.zeemaps.com/map/ntjrc?group=6756414" class="citation-link" target="_blank">ZeeMaps</a>
+            <a href="https://www.dealerbaba.com/suppliers/architecture-interiors-design/curtains-drapes/us-shutters-and-blinds.html" class="citation-link" target="_blank">DealerBaba</a>
+            <a href="https://www.startus.cc/company/us-shutters-and-blinds" class="citation-link" target="_blank">StartUs</a>
+            <a href="https://bizidex.com/en/us-shutters-and-blinds-window-treatments-710621" class="citation-link" target="_blank">BizIdex</a>
+            <a href="https://www.classifiedads.com/home_services_stores/22fxrhl4t3dd8" class="citation-link" target="_blank">Classified Ads</a>
+            <a href="https://www.insertbiz.com/listing/1810-s-reservoir-st-pomona-ca-91766-united-states-us-shutters-and-blinds/" class="citation-link" target="_blank">InsertBiz</a>
+            <a href="https://www.bunity.com/-3477fa2c-1e19-4c0b-8e29-0adffa8bab0d" class="citation-link" target="_blank">Bunity</a>
+            <a href="https://www.homeservice.contractors/united-states/pomona/us-shutters-and-blinds" class="citation-link" target="_blank">HomeService Contractors</a>
+            <a href="https://citysquares.com/b/us-shutters-and-blinds-26222605?updated=true" class="citation-link" target="_blank">CitySquares</a>
+            <a href="https://app.foursquare.com/v/us-shutters-and-blinds/680b7113a147240231341ef1" class="citation-link" target="_blank">Foursquare</a>
+            <a href="https://weboworld.com/listing/california/pomona/Home-Furniture-and-Furnishings/us-shutters-and-blinds" class="citation-link" target="_blank">WeboWorld</a>
+            <a href="https://www.blinx.biz/us-shutters-and-blinds" class="citation-link" target="_blank">Blinx</a>
+            <a href="https://www.brownbook.net/business/53774842/us-shutters-and-blinds/" class="citation-link" target="_blank">BrownBook</a>
+            <a href="https://ebusinesspages.com/US-Shutters-and-Blinds_epuqj.co?PostReturn=0" class="citation-link" target="_blank">eBusinessPages</a>
+            <a href="https://www.1stopstartup.com/pomona-ca/home-improvements-service/us-shutters-and-blinds" class="citation-link" target="_blank">1StopStartup</a>
+            <a href="https://mapfling.com/qw6742p" class="citation-link" target="_blank">MapFling</a>
+            <a href="https://www.b2bco.com/usshuttersandblinds" class="citation-link" target="_blank">B2BCO</a>
+            <a href="http://www.northlandhq.com/directory/listingdisplay.aspx?lid=71063" class="citation-link" target="_blank">Northland HQ</a>
+            <a href="https://www.earthmom.org/pomona-ca/home-services/us-shutters-and-blinds" class="citation-link" target="_blank">EarthMom</a>
+            <a href="https://www.muslimyellowpages.com/united-states/pomona/home-improvement/us-shutters-and-blinds" class="citation-link" target="_blank">Muslim Yellow Pages</a>
+            <a href="https://www.trysmallbiz.com/united-states/pomona/home-services/us-shutters-and-blinds" class="citation-link" target="_blank">TrySmallBiz</a>
+            <a href="https://list.ly/list/C5gw-us-shutters-and-blinds" class="citation-link" target="_blank">List.ly</a>
+            <a href="https://www.pomonaonline.us/profile/us-shutters-and-blinds" class="citation-link" target="_blank">Pomona Online</a>
+            <a href="https://www.freelistingusa.com/listings/us-shutters-and-blinds" class="citation-link" target="_blank">FreeListing USA</a>
+            <a href="https://www.topgoogle.com/listing/us-shutters-and-blinds/" class="citation-link" target="_blank">TopGoogle</a>
+            <a href="https://ursads.com/588/posts/3/27/2363814.html" class="citation-link" target="_blank">UrsAds</a>
+            <a href="https://www.nextbizthing.com/united-states/pomona/home-20-garden/us-shutters-and-blinds" class="citation-link" target="_blank">NextBizThing</a>
+            <a href="https://vymaps.com/US/US-Shutters-And-Blinds-VN91691/" class="citation-link" target="_blank">VY Maps</a>
+            <a href="https://www.a-zbusinessfinder.com/business-directory/US-Shutters-and-Blinds-Pomona-California-USA/34270783/" class="citation-link" target="_blank">A-Z Business Finder</a>
+            <a href="https://www.finduslocal.com/drapery-hardware-and-window-blinds-and-shades/california/pomona/us-shutters-and-blinds_1810-s-reservoir-st-pomona-ca-91766-united-states/" class="citation-link" target="_blank">Find Us Local</a>
+            <a href="https://world-business-zone.com/listing/us-shutters-and-blinds/" class="citation-link" target="_blank">World Business Zone</a>
+            <a href="https://www.storeboard.com/usshuttersandblinds" class="citation-link" target="_blank">Storeboard</a>
+            <a href="https://www.ehbact.com/pomona-ca/home-garden/us-shutters-and-blinds" class="citation-link" target="_blank">EHBACT</a>
+            <a href="https://www.expatriates.com/cls/59475997.html?1745814927" class="citation-link" target="_blank">Expatriates</a>
+            <a href="https://penzu.com/p/f269bb38c6870f7c" class="citation-link" target="_blank">Penzu</a>
+            <a href="https://www.scribblemaps.com/maps/view/US-Shutters-and-Blinds/7560BxZdTP" class="citation-link" target="_blank">Scribble Maps</a>
+            <a href="https://pastelink.net/18mj0oai" class="citation-link" target="_blank">PasteLink</a>
+            <a href="https://www.bizthistown.com/united-states/pomona/home-garden/us-shutters-and-blinds" class="citation-link" target="_blank">BizThisTown</a>
+            <a href="http://www.contractorsandsuppliers.com/pomona-ca/residential-contractors/us-shutters-and-blinds" class="citation-link" target="_blank">Contractors and Suppliers</a>
+            <a href="https://www.manta.com/c/m1xbbkm/us-shutters-and-blinds" class="citation-link" target="_blank">Manta</a>
+            <a href="http://www.todo15.com/pomona-ca/sample-category/us-shutters-and-blinds" class="citation-link" target="_blank">Todo15</a>
+            <a href="http://www.moorbusinessdirect.com/pomona-ca/home-services/us-shutters-and-blinds" class="citation-link" target="_blank">Moor Business Direct</a>
+            <a href="https://www.sold.com.au/pomona-ca/sample-category/us-shutters-and-blinds" class="citation-link" target="_blank">Sold.com.au</a>
+            <a href="https://www.ourblackeconomy.com/pomona-ca/home-services/us-shutters-and-blinds" class="citation-link" target="_blank">Our Black Economy</a>
+            <a href="http://www.officiallyiconic.com/pomona-ca/home-services/us-shutters-and-blinds" class="citation-link" target="_blank">Officially Iconic</a>
+            <a href="https://us-shutters-and-blinds.hub.biz/" class="citation-link" target="_blank">Hub.biz</a>
+            <a href="https://www.fastexpert.com/pros-windowtreatmentstore/us-shutters-and-blinds-121651/" class="citation-link" target="_blank">FastExpert</a>
+            <a href="https://www.apsense.com/user/ushuttersandblinds" class="citation-link" target="_blank">APSense</a>
+            <a href="https://www.provenexpert.com/us-shutters-and-blinds/?mode=preview" class="citation-link" target="_blank">ProvenExpert</a>
+            <a href="https://www.buildzoom.com/contractor/us-shutters-and-blinds" class="citation-link" target="_blank">BuildZoom</a>
+            <a href="https://thebuildermarket.com/pros/us-shutters-and-blinds-9ellnm3q" class="citation-link" target="_blank">The Builder Market</a>
+            <a href="https://pro.porch.com/pomona-ca/window-contractors/us-shutters-and-blinds/pp" class="citation-link" target="_blank">Porch Pro</a>
+            <a href="https://www.merchantcircle.com/us-shutters-and-blinds-los-angeles-ca" class="citation-link" target="_blank">MerchantCircle</a>
+            <a href="https://www.homify.com/professionals/9926331/us-shutters-and-blinds" class="citation-link" target="_blank">Homify</a>
+            <a href="https://clutch.co/profile/us-shutters-blinds?_gl=1*u3e6uv*_gcl_au*MTg4MjQxOTg4OC4xNzU5OTE4MTMz*_ga*NzM5ODE1MTE0LjE3NTk5MTgxMzM.*_ga_D0WFGX8X3V*czE3NTk5MTgxMzIkbzEkZzEkdDE3NTk5MTg2MjckajU2JGwwJGg4MzM0MTc5NDc." class="citation-link" target="_blank">Clutch</a>
+            <a href="https://yandex.com/maps/org/us_shutters_and_blinds/28566500794/?ll=10.854186%2C49.182076&utm_campaign=941672&utm_content=feedback_maps&utm_medium=email&utm_source=sender&utm_term=org&z=4" class="citation-link" target="_blank">Yandex Maps</a>
+            <a href="https://patch.com/california/pomona-ca/business/listing/551829/us-shutters-and-blinds" class="citation-link" target="_blank">Patch</a>
+            <a href="https://www.n49.com/biz/6906350/us-shutters-and-blinds-ca-pomona-1810-s-reservoir-st/" class="citation-link" target="_blank">N49</a>
+            <a href="https://www.sbdpro.com/business/us-shutters-and-blinds" class="citation-link" target="_blank">SBD Pro</a>
+            <a href="https://about.me/usshuttersandblinds" class="citation-link" target="_blank">About.me</a>
+            <a href="https://www.sitelike.org/similar/usshuttersandblinds.com/" class="citation-link" target="_blank">SiteLike</a>
+            <a href="https://issuu.com/ushuttersandblinds" class="citation-link" target="_blank">Issuu</a>
+            <a href="https://www.locanto.com/greensboro/ID_7950320973/US-Shutters-and-Blinds-offers-premium-custom-window-treatments.html" class="citation-link" target="_blank">Locanto</a>
+            <a href="https://www.marketlister.com/biz/us-shutters-and-blinds" class="citation-link" target="_blank">MarketLister</a>
+            <a href="https://www.tuugo.us/listing/us-shutters-and-blinds/" class="citation-link" target="_blank">Tuugo</a>
+            <a href="https://linktr.ee/ushuttersandblinds" class="citation-link" target="_blank">Linktree</a>
+            <a href="https://ezlocal.com/ca/pomona/window-treatment-store/0919324186" class="citation-link" target="_blank">EZ Local</a>
+            <a href="https://trueen.com/business/listing/us-shutters-and-blinds/656285" class="citation-link" target="_blank">Trueen</a>
+            <a href="https://www.owler.com/company/usshuttersandblinds" class="citation-link" target="_blank">Owler</a>
+            <a href="https://www.pinterest.com/usshuttersandblinds/" class="citation-link" target="_blank">Pinterest</a>
+            <a href="https://freebusinessdirectory.com//search_res_show.php?co=646806" class="citation-link" target="_blank">Free Business Directory</a>
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-info">
+                    <img src="https://usshuttersandblinds.com/wp-content/uploads/2025/03/shutter-blind-logo-1-2048x352.png" alt="US Shutters and Blinds Logo" class="footer-logo">
+                    <p>Since 2010, US Shutters and Blinds has been Southern California's trusted partner for premium window treatments. We combine decades of expertise with quality craftsmanship to deliver custom blinds, shades, and shutters that enhance your home's comfort, style, and value. Our commitment to excellence ensures every installation meets the highest standards of durability and aesthetic appeal.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#citations">Our Profiles</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><a href="https://maps.app.goo.gl/DuQhiSDMX5FvKzG37">1810 S Reservoir St<br>Pomona, CA 91766</a></p>
+                    <p><a href="tel:9096438749">(909) 643-8749</a></p>
+                    <p><a href="mailto:info@usshuttersandblinds.com">info@usshuttersandblinds.com</a></p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 US Shutters and Blinds. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
